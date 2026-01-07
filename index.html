@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>I Misteri del Monte Barro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- SCHERMATA INTRODUTTIVA -->
+    <div id="intro-screen" class="centered">
+        <h1>I Misteri del Monte Barro</h1>
+
+
+        <!-- CONTAINER TITUS + BOLLA -->
+        <div id="intro-bubble">
+            <!-- Immagine di Titus a sinistra -->
+            <img id="titus-img" src="./images/titus.png" alt="Titus Barronius">
+            <!-- Bolla del testo -->
+            <div id="speech-bubble">
+                <p>Salve, avventurieri! Io sono <strong>Titus Barronius</strong>, custode dei misteri del Monte Barro. 
+        Oggi sarete voi a intraprendere un percorso pieno di enigmi e sorprese. 
+        Vi guiderò passo passo, ma attenzione: ogni decisione e ogni risposta avranno conseguenze!</p> 
+            </div>
+        </div>
+
+
+        <p id="intro-text">
+            Lancia il dado, ogni casella corrisponde a un luogo misterioso.
+            Risolvi gli enigmi per avanzare, se sbaglierete dpvrete indietreggiare e fate molta attenzione agli enigmi!
+        </p>
+
+
+        <div id="player-setup"></div>
+        <button id="start-btn">Conferma e inizia</button>
+    </div>
+
+
+    <!-- GIOCO -->
+    <div id="game-container" class="centered" style="display:none;">
+        <div id="tabellone">
+            <div id="board-container">
+                <div id="dice-container">
+                    <button id="roll-btn">🎲 Lancia il dado</button>
+                    <p id="dice-result">Il dado verrà mostrato qui</p>
+                </div>
+                <div id="board"></div>
+            </div>
+            <div id="victory-msg">🎉 VITTORIA! 🎉</div>
+        </div>
+    </div>
+
+
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+.centered {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+#intro-screen {
+    margin-top: 50px;
+}
+
+#player-setup {
+    margin: 20px 0;
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content:center;
+}
+
+.player-option {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.player-option input {
+    width: 80px;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+.color-select {
+    width: 80px;
+    padding:5px;
+}
+
+#tabellone {
+    position: relative;
+    background-color: #eee;
+    border-radius: 25px;
+    padding: 30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin: 20px auto;
+}
+
+#board-container {
+    display:flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#dice-container {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width: 120px;
+    margin-right: 20px;
+}
+
+#roll-btn {
+    font-size:18px;
+    padding:8px;
+    cursor:pointer;
+}
+
+#dice-result {
+    margin-top:5px;
+    font-size:16px;
+    font-weight:bold;
+    text-align:center;
+    min-width: 100px;  
+    min-height: 30px;
+    word-wrap: break-word;
+}
+
+#board {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    background-color:#fff;
+    border-radius: 15px;
+}
+
+.cell {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #555;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    font-weight: bold;
+    font-size: 14px;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.cell:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.cell-number, .cell-name {
+    background-color: rgba(255,255,255,0.7);
+    border-radius: 4px;
+    padding: 3px 5px;
+    font-size: 12px;
+    text-align:center;
+}
+
+.cell.imprevisto { box-shadow: 0 0 20px red; }
+.cell.bonus { box-shadow: 0 0 20px yellow; }
+
+/* PEDINE */
+.player {
+    width: 25px;
+    height: 25px;
+    border-radius:50%;
+    border:2px solid #000;
+    position:absolute;
+    transition: all 0.5s ease;
+}
+
+/* PEDINE AFFIANCATE */
+.player-container {
+    display:flex;
+    gap:5px;
+}
+
+#victory-msg {
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0);
+    font-size:60px;
+    color:gold;
+    font-weight:bold;
+    text-shadow:3px 3px 15px #000;
+    transition: transform 0.6s ease-in-out;
+}
+
+#victory-msg.show {
+    transform:translate(-50%,-50%) scale(1.2);
+}
+
+/* ---------------- IMMAGINE TITUS + FUMETTO ---------------- */
+#intro-bubble {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#titus-img {
+    width: 250px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0px 0px 0px rgba(0,0,0,0.3);
+}
+
+#speech-bubble {
+    background-color: #ffffff;
+    border: 2px solid #555;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 500px;
+    position: relative;
+    font-size: 20px;
+    text-align: center;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    line-height: 1.5;
+}
+
+#speech-bubble::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: -20px;
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-right-color: #ffffff;
+    border-left: 0;
+    margin-top: -10px;
+}
+/* POPUP BONUS / IMPREVISTI */
+.popup-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.popup-bonus {
+    color: #b8860b;
+}
+
+.popup-imprevisto {
+    color: #b00020;
+}
+
+.popup-text {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.popup-btn {
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.popup-btn.bonus {
+    background-color: #ffd700;
+}
+
+.popup-btn.imprevisto {
+    background-color: #ff6b6b;
+    color: white;
+}
